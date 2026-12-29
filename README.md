@@ -2,7 +2,7 @@
 
 **[🌿 telekoala.com](https://telekoala.com)** · [Add your bot, channel or group](https://t.me/telekoalabot) · [Free helper bots](https://telekoala.com/en/koala-bots) · [Channel](https://t.me/telekoala)
 
-Curated lists of the best Telegram bots, mini apps, channels and groups, sorted by topic. Every entry was looked at by a human, dead ones fall out, and the numbers are refreshed from the tree at [telekoala.com](https://telekoala.com).
+Curated lists of the best Telegram bots, mini apps, channels and groups, sorted by topic and by language. Every entry was looked at by a human, dead ones fall out, and the numbers are refreshed from the tree at [telekoala.com](https://telekoala.com).
 
 Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest of each topic are here.
 
@@ -48,13 +48,25 @@ Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest
 - [🏷️ Bargains in Spanish and Portuguese](collections/bargains.md)
 - [🎉 Party games and quizzes](collections/party-games.md)
 
+## By language
+
+The topic lists above are in English. The biggest in other languages:
+
+- [Russian (Русский)](languages/ru.md) · 998 entries
+- [Portuguese (Português)](languages/pt.md) · 820 entries
+- [Spanish (Español)](languages/es.md) · 753 entries
+- [German (Deutsch)](languages/de.md) · 401 entries
+- [French (Français)](languages/fr.md) · 279 entries
+- [Chinese (中文)](languages/zh.md) · 31 entries
+- [Persian (فارسی)](languages/fa.md) · 25 entries
+
 ## Stickers and emoji
 
 Packs need pictures, so they live on the site: [sticker packs](https://telekoala.com/en/stickers) · [emoji packs](https://telekoala.com/en/emoji).
 
 ## Free helper bots for channels and groups
 
-Small bots run by the koala: one job each, no setup, free. [What each one does](https://telekoala.com/en/koala-bots) · [live status](https://zoo.telekoala.com)
+Small bots run by the koala: one job each, no setup, free. [What each one does](https://telekoala.com/en/koala-bots) · [live status](https://zoo.telekoala.com) · [example code to host your own](https://github.com/TeleKoala/telegram-bot-examples)
 
 - 👍 **Auto like**: [@Koala_like0_bot](https://t.me/Koala_like0_bot), [@Koala_like1_bot](https://t.me/Koala_like1_bot), [@Koala_like2_bot](https://t.me/Koala_like2_bot), [@Koala_like3_bot](https://t.me/Koala_like3_bot), [@Koala_fire_bot](https://t.me/Koala_fire_bot), [@Koala_heart_bot](https://t.me/Koala_heart_bot), [@Koala_thumb_bot](https://t.me/Koala_thumb_bot), [@Koala_lol_bot](https://t.me/Koala_lol_bot), [@Koala_clap_bot](https://t.me/Koala_clap_bot)
 - 💬 **First comment**: [@Koala_first_bot](https://t.me/Koala_first_bot)

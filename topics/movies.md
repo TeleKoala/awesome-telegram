@@ -14,7 +14,7 @@ The biggest English Telegram bots, mini apps, channels and groups about film & t
 
 ## Channels
 
-- [Film Companion](https://t.me/filmcompanionnews) - Your go to for movie reviews, celebrity interviews & entertainment news. · 117,170 subscribers · [details](https://telekoala.com/@filmcompanionnews)
+- [Film Companion](https://t.me/filmcompanionnews) - Your go to for movie reviews, celebrity interviews & entertainment news. · 117,248 subscribers · [details](https://telekoala.com/@filmcompanionnews)
 
 ---
 
