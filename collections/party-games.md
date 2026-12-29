@@ -4,7 +4,7 @@
 
 Quizzes, truth or dare, who is the spy: bots for fun rounds with friends. [See it with pictures](https://telekoala.com/en/collections/party-games).
 
-- [Quiz Bot](https://t.me/quizbot) - Create a quiz with several multiple choice questions and test your friends. · 1,589,954 monthly users · [details](https://telekoala.com/@quizbot)
+- [Quiz Bot](https://t.me/quizbot) - Create a quiz with several multiple choice questions and test your friends. · 1,587,432 monthly users · [details](https://telekoala.com/@quizbot)
 - [TriviaBot](https://t.me/triviabot) - This bot allows you to test your trivia knowledge. Add it to groups if you'd like to compete with friends. · [details](https://telekoala.com/@triviabot)
 - [Truth or Dare Group Party Game Friends Bot by Zovo](https://t.me/truthdarefriendsbot) - Play Truth or Dare with friends in groups via /play or one on one in private chat. addthisbot.com · [details](https://telekoala.com/@truthdarefriendsbot)
 - [Would You Rather Bot](https://t.me/rathergamebot) - Play "Would You Rather...?" game with a friend or alone. Many challenging questions await you! · [details](https://telekoala.com/@rathergamebot)

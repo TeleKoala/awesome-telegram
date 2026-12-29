@@ -6,18 +6,18 @@ The biggest English Telegram bots, mini apps, channels and groups about crypto. 
 
 ## Bots
 
-- [Crypto Bot](https://t.me/cryptobot) - Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. · 1,590,920 monthly users · [details](https://telekoala.com/@cryptobot)
-- [xRocket](https://t.me/xrocket) - #1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot — support & business inquiries · 537,561 monthly users · [details](https://telekoala.com/@xrocket)
-- [xRocket](https://t.me/tonrocketbot) - #1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot — support & business inquiries · 537,561 monthly users · [details](https://telekoala.com/@tonrocketbot)
-- [Fragment Auction Alerts](https://t.me/fragment) - 347,059 monthly users · [details](https://telekoala.com/@fragment)
-- [Dogs 🦴](https://t.me/dogshouse_bot) - The most Telegram-native memecoin. Join our @dogscommunity · 207,280 monthly users · [details](https://telekoala.com/@dogshouse_bot)
-- [Tonnel Relayer Bot](https://t.me/tonnel_network_bot) - #1 Zero-Knowledge Privacy Protocol on TON💎 · 128,367 monthly users · [details](https://telekoala.com/@tonnel_network_bot)
-- [HOT Wallet](https://t.me/herewalletbot) - Meet TON, Solana, NEAR & Ethereum within new generation Telegram crypto wallet. Updates: @hotonnear · 118,835 monthly users · [details](https://telekoala.com/@herewalletbot)
-- [Trojan on Solana](https://t.me/solana_trojanbot) - The Fastest and Most Advanced On-Chain Trading Bot built to put you in full control. · 94,265 monthly users · [details](https://telekoala.com/@solana_trojanbot)
+- [Crypto Bot](https://t.me/cryptobot) - Use @CryptoBot to buy, sell, store, @send and pay with cryptocurrency right in Telegram. · 1,593,343 monthly users · [details](https://telekoala.com/@cryptobot)
+- [xRocket](https://t.me/xrocket) - #1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot — support & business inquiries · 542,426 monthly users · [details](https://telekoala.com/@xrocket)
+- [xRocket](https://t.me/tonrocketbot) - #1 CEX & SocialFi platform on Telegram. @xrocketnews — news channel @TonRocketSupportBot — support & business inquiries · 542,426 monthly users · [details](https://telekoala.com/@tonrocketbot)
+- [Fragment Auction Alerts](https://t.me/fragment) - 336,959 monthly users · [details](https://telekoala.com/@fragment)
+- [Dogs 🦴](https://t.me/dogshouse_bot) - The most Telegram-native memecoin. Join our @dogscommunity · 229,675 monthly users · [details](https://telekoala.com/@dogshouse_bot)
+- [Tonnel Relayer Bot](https://t.me/tonnel_network_bot) - #1 Zero-Knowledge Privacy Protocol on TON💎 · 125,522 monthly users · [details](https://telekoala.com/@tonnel_network_bot)
+- [HOT Wallet](https://t.me/herewalletbot) - Meet TON, Solana, NEAR & Ethereum within new generation Telegram crypto wallet. Updates: @hotonnear · 120,316 monthly users · [details](https://telekoala.com/@herewalletbot)
+- [Trojan on Solana](https://t.me/solana_trojanbot) - The Fastest and Most Advanced On-Chain Trading Bot built to put you in full control. · 93,591 monthly users · [details](https://telekoala.com/@solana_trojanbot)
 - [Bitget Wallet Lite](https://t.me/bitgetwallet_tgbot) - Join 10M+ users to securely earn and transfer crypto on the TON blockchain Learn more @BitgetWalletLiteAnnouncement · 61,481 monthly users · [details](https://telekoala.com/@bitgetwallet_tgbot)
-- [Trojan Trading](https://t.me/trojan) - The Fastest and Most Advanced Cross-Chain Trading Bot built to put you in full control. · 28,327 monthly users · [details](https://telekoala.com/@trojan)
-- [BONKbot](https://t.me/bonkbot_bot) - BONKbot is the fastest and simplest way to trade on Solana. No compromises. · 13,117 monthly users · [details](https://telekoala.com/@bonkbot_bot)
-- [xRocket Support](https://t.me/tonrocketsupportbot) - @xRocket Support - your 24/7 assistant in solving issues and problems · 12,086 monthly users · [details](https://telekoala.com/@tonrocketsupportbot)
+- [Trojan Trading](https://t.me/trojan) - The Fastest and Most Advanced Cross-Chain Trading Bot built to put you in full control. · 29,092 monthly users · [details](https://telekoala.com/@trojan)
+- [BONKbot](https://t.me/bonkbot_bot) - BONKbot is the fastest and simplest way to trade on Solana. No compromises. · 13,072 monthly users · [details](https://telekoala.com/@bonkbot_bot)
+- [xRocket Support](https://t.me/tonrocketsupportbot) - @xRocket Support - your 24/7 assistant in solving issues and problems · 12,027 monthly users · [details](https://telekoala.com/@tonrocketsupportbot)
 - [BananaGun · On-Chain Tool](https://t.me/banana_gun) - Banana Gun — the on-chain trading bot built by traders, for traders. Multi-chain: ETH, Solana, Base, and Blast. · 11,938 monthly users · [details](https://telekoala.com/@banana_gun)
 - [CryptoWhale](https://t.me/cryptowhalebot) - Crypto, Stocks, FX Pricing, Charting, & News Bot Channels Main: @WhaleBotAlerts Liqs: @WhaleBotRektd Dev @icebergy · 10,859 monthly users · [details](https://telekoala.com/@cryptowhalebot)
 - [Polycool App](https://t.me/polycoolapp_bot) - Track and copy insiders & smart wallets instantly on Polymarket. Powered by Polymarket. · 10,343 monthly users · [details](https://telekoala.com/@polycoolapp_bot)
@@ -34,32 +34,32 @@ The biggest English Telegram bots, mini apps, channels and groups about crypto. 
 
 ## Mini apps
 
-- [MRKT](https://t.me/mrkt) - Digital Assets Home Channel: @officialmrkt Support: @mrkthelpservicebot FAQ: https://faq.mrkt.land/ · 733,643 monthly users · [details](https://telekoala.com/@mrkt)
-- [MRKT](https://t.me/main_mrkt_bot) - Digital Assets Home Channel: @officialmrkt Support: @mrkthelpservicebot FAQ: https://faq.mrkt.land/ · 733,643 monthly users · [details](https://telekoala.com/@main_mrkt_bot)
-- [Portals Market](https://t.me/portals) - Open the portal. Trade your gifts. Deposit: @GiftsToPortals Channel: @portalscommunity Support: @portalshelpbot · 413,020 monthly users · [details](https://telekoala.com/@portals)
-- [Blum](https://t.me/blum) - Trade, connect, grow and… farm Blum Points! Made by @blumcrypto team 🌸 · 386,539 monthly users · [details](https://telekoala.com/@blum)
-- [Major](https://t.me/major) - The legendary #1 rating app. Now with a built-in NFT market, Verification, Games, Staking and many more. · 120,882 monthly users · [details](https://telekoala.com/@major)
-- [Time Farm](https://t.me/timefarmcryptobot) - Maximize your productivity and earn SECOND tokens · 101,863 monthly users · [details](https://telekoala.com/@timefarmcryptobot)
+- [MRKT](https://t.me/mrkt) - Digital Assets Home Channel: @officialmrkt Support: @mrkthelpservicebot FAQ: https://faq.mrkt.land/ · 770,884 monthly users · [details](https://telekoala.com/@mrkt)
+- [MRKT](https://t.me/main_mrkt_bot) - Digital Assets Home Channel: @officialmrkt Support: @mrkthelpservicebot FAQ: https://faq.mrkt.land/ · 770,884 monthly users · [details](https://telekoala.com/@main_mrkt_bot)
+- [Portals Market](https://t.me/portals) - Open the portal. Trade your gifts. Deposit: @GiftsToPortals Channel: @portalscommunity Support: @portalshelpbot · 417,257 monthly users · [details](https://telekoala.com/@portals)
+- [Blum](https://t.me/blum) - Trade, connect, grow and… farm Blum Points! Made by @blumcrypto team 🌸 · 386,944 monthly users · [details](https://telekoala.com/@blum)
+- [Major](https://t.me/major) - The legendary #1 rating app. Now with a built-in NFT market, Verification, Games, Staking and many more. · 129,570 monthly users · [details](https://telekoala.com/@major)
+- [Time Farm](https://t.me/timefarmcryptobot) - Maximize your productivity and earn SECOND tokens · 103,329 monthly users · [details](https://telekoala.com/@timefarmcryptobot)
 - [Tomarket App](https://t.me/tomarket_ai_bot) - Harvest, farm and obtain $TOMATO. Be early for what's coming @Tomarketai 🍅 The more, the better. 👀🪂📦 · 51,824 monthly users · [details](https://telekoala.com/@tomarket_ai_bot)
-- [Binance Moonbix bot](https://t.me/binance_moonbix_bot) - 44,756 monthly users · [details](https://telekoala.com/@binance_moonbix_bot)
-- [XPocket](https://t.me/pocketfi_bot) - TON Trading App Support: @pocketfiofficialsupportbot News: @pocketfi · 34,414 monthly users · [details](https://telekoala.com/@pocketfi_bot)
+- [Binance Moonbix bot](https://t.me/binance_moonbix_bot) - 45,628 monthly users · [details](https://telekoala.com/@binance_moonbix_bot)
+- [XPocket](https://t.me/pocketfi_bot) - TON Trading App Support: @pocketfiofficialsupportbot News: @pocketfi · 34,132 monthly users · [details](https://telekoala.com/@pocketfi_bot)
 - [OKX Wallet](https://t.me/okx_wallet_bot) - OKX Telegram Mini Wallet will pause on Sep 30, 2025, 6PM (UTC+8). Upgrades are on the way - stay tuned! · [details](https://telekoala.com/@okx_wallet_bot)
 
 ## Channels
 
-- [Gram of TON](https://t.me/toncoin) - GRAM is the native token of TON — The Open Network. · 5,891,031 subscribers · [details](https://telekoala.com/@toncoin)
-- [Keeper News](https://t.me/tonkeeper_news) - The official news channel of Keeper. Download Keeper for iOS and Android https://keeperwallet.com/ Help Center keeperwallet.helpscoutdocs.com Support @tonkee... · 3,928,558 subscribers · [details](https://telekoala.com/@tonkeeper_news)
-- [Not Pixel Channel](https://t.me/notpixel_channel) - mexc.com/exchange/PXUSDT Not Pixel @notpixel Pixel World @pixelworld Pixel Market @pixelmarket notpixel.org / pw.game x.com/notpixelx · 2,964,268 subscribers · [details](https://telekoala.com/@notpixel_channel)
-- [UXUY I Invest the World with Al+Stablecoin](https://t.me/uxuycom) - On-Chain Robinhood for Stablecoins. Al-powered trading for crypto, stocks & commodities Backed by Yzilabs Download: https://uxuy.com/join/QvJWU08ydoo X: http... · 884,986 subscribers · [details](https://telekoala.com/@uxuycom)
-- [OKX Announcements](https://t.me/okxannouncements) - TG Group: https://t.me/OKXOfficialEnglish Campaign: https://t.me/okxcampaignannouncements Web3: https://t.me/okxwalletannouncement Discord: https://discord.g... · 790,956 subscribers · [details](https://telekoala.com/@okxannouncements)
-- [xRocket News](https://t.me/xrocketnews) - News and updates of the xRocket ecosystem @xrocket — xRocket bot @tonrocketchaten — chat @tonrocketdrops — cheques & drops x.com/xRockettg — X account https:... · 210,450 subscribers · [details](https://telekoala.com/@xrocketnews)
-- [The Open Network](https://t.me/tonblockchain) - THE CHANNEL HAS BEEN ARCHIVED. Actual media about TON - https://ton.org/community. This channel featured news from various authors at the beginning of The Op... · 181,733 subscribers · [details](https://telekoala.com/@tonblockchain)
+- [Gram of TON](https://t.me/toncoin) - GRAM is the native token of TON — The Open Network. · 5,884,764 subscribers · [details](https://telekoala.com/@toncoin)
+- [Keeper News](https://t.me/tonkeeper_news) - The official news channel of Keeper. Download Keeper for iOS and Android https://keeperwallet.com/ Help Center keeperwallet.helpscoutdocs.com Support @tonkee... · 3,922,398 subscribers · [details](https://telekoala.com/@tonkeeper_news)
+- [Not Pixel Channel](https://t.me/notpixel_channel) - mexc.com/exchange/PXUSDT Not Pixel @notpixel Pixel World @pixelworld Pixel Market @pixelmarket notpixel.org / pw.game x.com/notpixelx · 2,958,440 subscribers · [details](https://telekoala.com/@notpixel_channel)
+- [UXUY I Invest the World with Al+Stablecoin](https://t.me/uxuycom) - On-Chain Robinhood for Stablecoins. Al-powered trading for crypto, stocks & commodities Backed by Yzilabs Download: https://uxuy.com/join/QvJWU08ydoo X: http... · 884,614 subscribers · [details](https://telekoala.com/@uxuycom)
+- [OKX Announcements](https://t.me/okxannouncements) - TG Group: https://t.me/OKXOfficialEnglish Campaign: https://t.me/okxcampaignannouncements Web3: https://t.me/okxwalletannouncement Discord: https://discord.g... · 784,970 subscribers · [details](https://telekoala.com/@okxannouncements)
+- [xRocket News](https://t.me/xrocketnews) - News and updates of the xRocket ecosystem @xrocket — xRocket bot @tonrocketchaten — chat @tonrocketdrops — cheques & drops x.com/xRockettg — X account https:... · 210,222 subscribers · [details](https://telekoala.com/@xrocketnews)
+- [The Open Network](https://t.me/tonblockchain) - THE CHANNEL HAS BEEN ARCHIVED. Actual media about TON - https://ton.org/community. This channel featured news from various authors at the beginning of The Op... · 181,674 subscribers · [details](https://telekoala.com/@tonblockchain)
 - [Rapira News](https://t.me/rapiranews) - Official news channel of the crypto exchange Rapira.net — stay informed about all platform updates and changes ⚡️ Boost https://t.me/boost/RapiraNews · 119 subscribers · [details](https://telekoala.com/@rapiranews)
 
 ## Groups
 
-- [Binance English](https://t.me/binanceexchange) - Binance announcements: @binanceannouncements Other Languages: Please type /communities in the chat to find our other communities. · 301,770 members · [details](https://telekoala.com/@binanceexchange)
-- [Nano (XNO) Official English chat](https://t.me/nanocurrency) - Nano is 0 fee instant digital currency Website: https://nano.org/ Nano Hub : https://hub.nano.org/ Announcement: https://t.me/nanoinfoen Discord: chat.nano.o... · 3,628 members · [details](https://telekoala.com/@nanocurrency)
+- [Binance English](https://t.me/binanceexchange) - Binance announcements: @binanceannouncements Other Languages: Please type /communities in the chat to find our other communities. · 301,400 members · [details](https://telekoala.com/@binanceexchange)
+- [Nano (XNO) Official English chat](https://t.me/nanocurrency) - Nano is 0 fee instant digital currency Website: https://nano.org/ Nano Hub : https://hub.nano.org/ Announcement: https://t.me/nanoinfoen Discord: chat.nano.o... · 3,630 members · [details](https://telekoala.com/@nanocurrency)
 
 ---
 

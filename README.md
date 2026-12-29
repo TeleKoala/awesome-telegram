@@ -52,7 +52,7 @@ Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest
 
 The topic lists above are in English. The biggest in other languages:
 
-- [Russian (Русский)](languages/ru.md) · 998 entries
+- [Russian (Русский)](languages/ru.md) · 999 entries
 - [Portuguese (Português)](languages/pt.md) · 820 entries
 - [Spanish (Español)](languages/es.md) · 753 entries
 - [German (Deutsch)](languages/de.md) · 401 entries
