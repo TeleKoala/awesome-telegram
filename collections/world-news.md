@@ -1,5 +1,7 @@
 # 🗞️ World news
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Big newsrooms from New York to Singapore, right in your chat. In English. [See it with pictures](https://telekoala.com/en/collections/world-news).
 
 - [The New York Times](https://t.me/nytimes) - New York Times coverage from around the world, including the Russia-Ukraine war. Get the latest at https://www.nytimes.com/world · 187,299 subscribers · [details](https://telekoala.com/@nytimes)

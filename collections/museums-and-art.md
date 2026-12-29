@@ -1,5 +1,7 @@
 # 🖼️ Museums and art
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Great museums and artists show their pictures in a channel. Looking works in any language. [See it with pictures](https://telekoala.com/en/collections/museums-and-art).
 
 - [Третьяковка официально](https://t.me/gt_gallery) - Официальный Telegram-канал Государственной Третьяковской галереи. Заявление № 8555067171 Новости, анонсы событий, истории и другая информация о жизни музея. ... · 49,350 subscribers · [details](https://telekoala.com/@gt_gallery)

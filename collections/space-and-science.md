@@ -1,5 +1,7 @@
 # 🔭 Space and science
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 The astronomy picture of the day, news from research and nature to marvel at. Channels in several languages. [See it with pictures](https://telekoala.com/en/collections/space-and-science).
 
 - [NASA's Astronomy Picture of the Day](https://t.me/apod_telegram) - To find and view past APODs, tap here: t.me/apodQA/3 NASA's APOD presence in Telegram: science.nasa.gov/apod Each day a different image of our fascinating un... · 36,376 subscribers · [details](https://telekoala.com/@apod_telegram)

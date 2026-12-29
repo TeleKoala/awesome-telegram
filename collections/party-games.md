@@ -1,5 +1,7 @@
 # 🎉 Party games and quizzes
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Quizzes, truth or dare, who is the spy: bots for fun rounds with friends. [See it with pictures](https://telekoala.com/en/collections/party-games).
 
 - [Quiz Bot](https://t.me/quizbot) - Create a quiz with several multiple choice questions and test your friends. · 1,589,954 monthly users · [details](https://telekoala.com/@quizbot)

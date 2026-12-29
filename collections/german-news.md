@@ -1,5 +1,7 @@
 # 📰 News in German
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Tagesschau, Spiegel, FAZ, heise and a bit of satire: German-language news channels for a quick overview. [See it with pictures](https://telekoala.com/en/collections/german-news).
 
 - [Tagesschau](https://t.me/tagesschau24) - Tagesschau Nachrichten Bei Störungen hier melden: @t24stoerung Inhaltliche Rückmeldungen richten Sie bitte an die Redaktion auf tagesschau.de · 13,755 subscribers · [details](https://telekoala.com/@tagesschau24)

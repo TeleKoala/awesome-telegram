@@ -1,5 +1,7 @@
 # 💻 For developers
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Groups and channels about programming, from web development and Python to Telegram bots. In English and Russian. [See it with pictures](https://telekoala.com/en/collections/developers).
 
 - [Web Developers Group](https://t.me/webdevelopergroups) - A community of passionate web developers sharing knowledge, resources, and opportunities to grow together in the world of web development. Admin: @lovedata · 20,292 members · [details](https://telekoala.com/@webdevelopergroups)

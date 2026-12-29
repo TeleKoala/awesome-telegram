@@ -1,5 +1,7 @@
 # 🎲 Games for your group
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Werewolf, UNO, drawing games or tic-tac-toe: bots that turn any group chat into a game night. [See it with pictures](https://telekoala.com/en/collections/group-games).
 
 - [Werewolf Moderator ☮](https://t.me/werewolfbot) - Werewolf Moderator bot - http://www.tgwerewolf.com for information Source: github.com/GreyWolfDev/Werewolf · 55,662 monthly users · [details](https://telekoala.com/@werewolfbot)

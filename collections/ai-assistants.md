@@ -1,5 +1,7 @@
 # 🧠 AI assistants in your chat
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Ask questions, write texts, have pictures painted: these bots bring well-known AI models straight into Telegram. [See it with pictures](https://telekoala.com/en/collections/ai-assistants).
 
 - [Grok](https://t.me/grokai) - Grok 3 is xAI's frontier language model. Now available for free to all Telegram Premium subscribers! · 26,009 monthly users · [details](https://telekoala.com/@grokai)

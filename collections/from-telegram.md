@@ -1,5 +1,7 @@
 # ✈️ Straight from Telegram
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 The official channels and bots by Telegram itself: news, tips and the tools that create bots and stickers. [See it with pictures](https://telekoala.com/en/collections/from-telegram).
 
 - [Telegram News](https://t.me/telegram) - The official Telegram on Telegram. Much recursion. Very Telegram. Wow. · 8,885,788 subscribers · [details](https://telekoala.com/@telegram)

@@ -1,5 +1,7 @@
 # 🐨 Awesome Telegram [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**[🌿 telekoala.com](https://telekoala.com)** · [Add your bot, channel or group](https://t.me/telekoalabot) · [Free helper bots](https://telekoala.com/en/koala-bots) · [Channel](https://t.me/telekoala)
+
 Curated lists of the best Telegram bots, mini apps, channels and groups, sorted by topic. Every entry was looked at by a human, dead ones fall out, and the numbers are refreshed from the tree at [telekoala.com](https://telekoala.com).
 
 Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest of each topic are here.
@@ -75,3 +77,8 @@ Please do not open pull requests for single entries: the lists are written from 
 ## License
 
 [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Descriptions are the entries' own words from Telegram.
+
+---
+
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 29, 2026. [Add yours](https://t.me/telekoalabot) for free.
+

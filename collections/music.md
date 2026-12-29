@@ -1,5 +1,7 @@
 # 🎵 Find and recognise music
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 What song is that? These bots recognise songs, look up lyrics, share what you are listening to and bring podcasts into the chat. [See it with pictures](https://telekoala.com/en/collections/music).
 
 - [𝄞 ShazamVoiceBot  VoiceShazamBot Kuynavobot](https://t.me/shazamvoice_bot) - 🎶 Find any song by voice, audio or video. Ads & Support: @CyberEmperor · 34,713 monthly users · [details](https://telekoala.com/@shazamvoice_bot)

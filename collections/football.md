@@ -1,5 +1,7 @@
 # ⚽ Football
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Transfers, results and rumours from the big leagues, in several languages. [See it with pictures](https://telekoala.com/en/collections/football).
 
 - [Official Fabrizio Romano](https://t.me/fabrizioromanotg) - 📣 Welcome to my Telegram Channel! 📱 instagram.com/fabriziorom 📱 youtube.com/@FabrizioRomanoYT 📱 youtube.com/@FabrizioRomanoItaliano 📱 twitter.com/fabriziorom... · 385,924 subscribers · [details](https://telekoala.com/@fabrizioromanotg)

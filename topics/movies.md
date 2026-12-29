@@ -1,5 +1,7 @@
 # 🎬 Awesome Telegram: Film & TV
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 The biggest English Telegram bots, mini apps, channels and groups about film & tv. More, and other languages, [on Telekoala](https://telekoala.com/en?category=movies).
 
 ## Bots

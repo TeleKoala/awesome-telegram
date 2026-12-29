@@ -1,5 +1,7 @@
 # 🔐 Cyber security
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Vulnerabilities, malware and network shutdowns: channels for everyone who wants to know what is burning online. [See it with pictures](https://telekoala.com/en/collections/cyber-security).
 
 - [The Hacker News](https://t.me/thehackernews) - ⭐ Official THN Telegram Channel — A trusted, widely read, independent source for breaking news and tech coverage about cybersecurity and hacking. 📨 Contact: ... · 169,547 subscribers · [details](https://telekoala.com/@thehackernews)

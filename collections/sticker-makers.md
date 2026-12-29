@@ -1,5 +1,7 @@
 # 🎨 Make your own stickers
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Photos, videos or quotes become stickers and emoji. With these bots you build your own pack. [See it with pictures](https://telekoala.com/en/collections/sticker-makers).
 
 - [Stickers Bot](https://t.me/stickers) - Create Telegram Stickers and get usage stats for your stickers with this bot. · 673,581 monthly users · [details](https://telekoala.com/@stickers)

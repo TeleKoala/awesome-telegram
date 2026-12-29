@@ -1,5 +1,7 @@
 # 🛡️ Tools for group admins
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 Bots that keep spam out, greet newcomers, schedule posts and deliver statistics. Your group stays tidy, even while you sleep like a koala. [See it with pictures](https://telekoala.com/en/collections/group-admins).
 
 - [Rose](https://t.me/missrose_bot) - Powerful group mod bot. Updates: @RoseNews. Get your own: @RoseClonebot 7b6dX3nE25xrfNViEKZHL9wVJFcBxQYuWPpmzHUxx28H · 2,182,781 monthly users · [details](https://telekoala.com/@missrose_bot)

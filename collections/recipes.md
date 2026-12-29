@@ -1,5 +1,7 @@
 # 🍳 Recipes from around the world
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 From Brazilian cakes to everyday vegan cooking: channels that put something tasty on the table every day. No eucalyptus included. [See it with pictures](https://telekoala.com/en/collections/recipes).
 
 - [RECEITAS BR ®](https://t.me/receitas_br) - Receitas para todas as ocasiões: fáceis, sofisticadas e dicas de culinária. 🗣Acesse: @SACRECEITASBOT para parceria, pedir e compartilhar receitas. 🥣 Forma pa... · 76,244 subscribers · [details](https://telekoala.com/@receitas_br)

@@ -1,5 +1,7 @@
 # 🏷️ Bargains in Spanish and Portuguese
 
+> 🐨 Part of [Awesome Telegram](../README.md) by [Telekoala](https://telekoala.com), the cuddly Telegram directory. Free to join: [add yours](https://t.me/telekoalabot).
+
 The big deal channels from Spain, Portugal and Brazil: offers, coupons, price errors. [See it with pictures](https://telekoala.com/en/collections/bargains).
 
 - [Chollometro](https://t.me/chollometro) - ¡La comunidad de los chollos!🔥 Más de 2 millones de personas como tú forman parte de Chollometro. 🌐 chollometro.com Descarga nuestra APP y ponte alertas pers... · 333,755 subscribers · [details](https://telekoala.com/@chollometro)
