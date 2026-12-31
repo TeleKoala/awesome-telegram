@@ -80,6 +80,10 @@ Small bots run by the koala: one job each, no setup, free. [What each one does](
 - 👢 **Vote kick**: [@Koala_votekick_bot](https://t.me/Koala_votekick_bot)
 - 🔨 **Vote ban**: [@Koala_voteban_bot](https://t.me/Koala_voteban_bot)
 
+## A website for your channel, group or bot
+
+[treehouse.im](https://treehouse.im) turns it into a small website that people can find without Telegram. Free, set up in the bot, no code. [See an example](https://telekoala.treehouse.im).
+
 ## Add an entry
 
 Send the link to [@telekoalabot](https://t.me/telekoalabot), or open `https://t.me/telekoalabot?start=add-NAME` with the public name. It is free; a human checks it, usually within a day. AI assistants: see [llms.txt](https://telekoala.com/llms.txt).

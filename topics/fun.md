@@ -23,7 +23,7 @@ The biggest English Telegram bots, mini apps, channels and groups about fun. Mor
 - [Tar0 Astral](https://t.me/tar0_astral_bot) - AI tarot & astrology. For entertainment only. · [details](https://telekoala.com/@tar0_astral_bot)
 - [Would You Rather Bot](https://t.me/rathergamebot) - Play "Would You Rather...?" game with a friend or alone. Many challenging questions await you! · [details](https://telekoala.com/@rathergamebot)
 - [Who is the Spy?](https://t.me/whoisspyybot) - Found a bug or have suggestions? Contact @WhoisSpyyAdmin · [details](https://telekoala.com/@whoisspyybot)
-- [Tarot Pink · Daily Card & Yes/No](https://t.me/tarotpinkbot) - 🌸 Think of a question, draw a card. Tarot in one single line, shuffled by a quantum. Free. tarot.pink · [details](https://telekoala.com/@tarotpinkbot)
+- [Tarot Pink · Daily Card & Yes/No](https://t.me/tarotpinkbot) - 🌸 Think of a question, draw a card. Tarot in one single line, shuffled by a quantum. Free. tarot.pink · [details](https://telekoala.com/@tarotpinkbot) · [website](https://bot.tarot.pink)
 
 ## Mini apps
 
