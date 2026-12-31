@@ -12,13 +12,13 @@ The biggest English Telegram bots, mini apps, channels and groups about health &
 
 ## Channels
 
-- [Fitness Living®](https://t.me/fitnessliving) - 28,653 subscribers · [details](https://telekoala.com/@fitnessliving)
-- [SG Fitness & Health](https://t.me/sgfitnesshealth) - The latest fitness news, discounts and tips in Singapore! 👉 Feedback/Enquiry: tco.sg/sgfitnesshealthform 👉 Follow us: tco.sg/telegramcollective Genre: Fitnes... · 24,200 subscribers · [details](https://telekoala.com/@sgfitnesshealth)
-- [HealthHub.sg](https://t.me/healthhubsg) - Receive bite-sized health news, tips, updates and more! Find us at www.HealthHub.sg or watch our videos on TikTok for.sg/hh-TikTok HealthHub is an initiative... · 16,803 subscribers · [details](https://telekoala.com/@healthhubsg)
-- [ManFit](https://t.me/manmuscuuu) - Fitness and X · 9,464 subscribers · [details](https://telekoala.com/@manmuscuuu)
-- [Afya Cardiopapers](https://t.me/cardiopapers) - 7,454 subscribers · [details](https://telekoala.com/@cardiopapers)
-- [GNU Health](https://t.me/gnuhealth) - The GNU Health channel · 274 subscribers · [details](https://telekoala.com/@gnuhealth)
+- [Fitness Living®](https://t.me/fitnessliving) - 28,634 subscribers · [details](https://telekoala.com/@fitnessliving)
+- [SG Fitness & Health](https://t.me/sgfitnesshealth) - The latest fitness news, discounts and tips in Singapore! 👉 Feedback/Enquiry: tco.sg/sgfitnesshealthform 👉 Follow us: tco.sg/telegramcollective Genre: Fitnes... · 24,197 subscribers · [details](https://telekoala.com/@sgfitnesshealth)
+- [HealthHub.sg](https://t.me/healthhubsg) - Receive bite-sized health news, tips, updates and more! Find us at www.HealthHub.sg or watch our videos on TikTok for.sg/hh-TikTok HealthHub is an initiative... · 16,805 subscribers · [details](https://telekoala.com/@healthhubsg)
+- [ManFit](https://t.me/manmuscuuu) - Fitness and X · 9,439 subscribers · [details](https://telekoala.com/@manmuscuuu)
+- [Afya Cardiopapers](https://t.me/cardiopapers) - 7,447 subscribers · [details](https://telekoala.com/@cardiopapers)
+- [GNU Health](https://t.me/gnuhealth) - The GNU Health channel · 275 subscribers · [details](https://telekoala.com/@gnuhealth)
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 29, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.

@@ -4,7 +4,7 @@
 
 Curated lists of the best Telegram bots, mini apps, channels and groups, sorted by topic and by language. Every entry was looked at by a human, dead ones fall out, and the numbers are refreshed from the tree at [telekoala.com](https://telekoala.com).
 
-Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest of each topic are here.
+Last refresh: December 31, 2026 · 1113 English entries in the tree, the biggest of each topic are here.
 
 ## By topic
 
@@ -16,7 +16,7 @@ Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest
 - [📚 Learning](topics/learning.md)
 - [🎉 Fun](topics/fun.md)
 - [🎵 Music](topics/music.md)
-- [💼 Business](topics/business.md)
+- [💼 Business & Marketing](topics/business.md)
 - [📍 Local](topics/local.md)
 - [🧰 Tools](topics/tools.md)
 - [⚽ Sports](topics/sports.md)
@@ -52,17 +52,17 @@ Last refresh: December 29, 2026 · 1148 English entries in the tree, the biggest
 
 The topic lists above are in English. The biggest in other languages:
 
-- [Russian (Русский)](languages/ru.md) · 999 entries
-- [Portuguese (Português)](languages/pt.md) · 820 entries
-- [Spanish (Español)](languages/es.md) · 753 entries
-- [German (Deutsch)](languages/de.md) · 401 entries
-- [French (Français)](languages/fr.md) · 279 entries
+- [Russian (Русский)](languages/ru.md) · 964 entries
+- [Portuguese (Português)](languages/pt.md) · 805 entries
+- [Spanish (Español)](languages/es.md) · 695 entries
+- [German (Deutsch)](languages/de.md) · 404 entries
+- [French (Français)](languages/fr.md) · 266 entries
 - [Chinese (中文)](languages/zh.md) · 31 entries
-- [Persian (فارسی)](languages/fa.md) · 25 entries
+- [Persian (فارسی)](languages/fa.md) · 24 entries
 
 ## Stickers and emoji
 
-Packs need pictures, so they live on the site: [sticker packs](https://telekoala.com/en/stickers) · [emoji packs](https://telekoala.com/en/emoji).
+Packs need pictures, so they live on the site: [sticker packs](https://telekoala.com/en/stickers) · [emoji packs](https://telekoala.com/en/emoji) · [the koala's own pack](https://t.me/addstickers/telekoala_by_telekoalabot).
 
 ## Free helper bots for channels and groups
 
@@ -92,5 +92,5 @@ Please do not open pull requests for single entries: the lists are written from 
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 29, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
 

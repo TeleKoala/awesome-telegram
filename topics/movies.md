@@ -12,10 +12,6 @@ The biggest English Telegram bots, mini apps, channels and groups about film & t
 - [Movie Release Bot](https://t.me/moviereleasebot) - Receive notifications when selected movies are about to release https://heisenbug.lv · [details](https://telekoala.com/@moviereleasebot)
 - [Subtitles](https://t.me/subtitle_dl_bot) - I'll Provide Subtitles Of Movies @odbots · [details](https://telekoala.com/@subtitle_dl_bot)
 
-## Channels
-
-- [Film Companion](https://t.me/filmcompanionnews) - Your go to for movie reviews, celebrity interviews & entertainment news. · 117,170 subscribers · [details](https://telekoala.com/@filmcompanionnews)
-
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 29, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
