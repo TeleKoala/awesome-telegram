@@ -6,25 +6,25 @@ The biggest English Telegram bots, mini apps, channels and groups about food & d
 
 ## Bots
 
-- [Durger King](https://t.me/durgerkingbot) - Use this bot to order fictional fast food – the only fast food that is good for your health! · 12,660 monthly users · [details](https://telekoala.com/@durgerkingbot)
+- [Durger King](https://t.me/durgerkingbot) - Use this bot to order fictional fast food – the only fast food that is good for your health! · 13,114 monthly users · [details](https://telekoala.com/@durgerkingbot)
 
 ## Channels
 
-- [SG Food Deals](https://t.me/sgfooddeals) - A Telegram channel for foodies with the latest food promotions and discounts in Singapore. 👉 Enquiry: tco.sg/sgfooddealsform 👉 Follow us: tco.sg/telegramcoll... · 134,268 subscribers · [details](https://telekoala.com/@sgfooddeals)
-- [Fork & Flame](https://t.me/culinary_haven) - Satisfy your cravings with global recipes, chef tips, and culinary stories 👩🏻‍🍳 · 111,742 subscribers · [details](https://telekoala.com/@culinary_haven)
-- [Tasty Bites Daily](https://t.me/kitchencrave) - Easy, delicious recipes for everyday cooking! 🌶️ · 68,593 subscribers · [details](https://telekoala.com/@kitchencrave)
-- [Eatbook](https://t.me/eatbooksg) - Reviews and recommendations on Singapore food 😋 Follow @TSLMedia to catch up on the latest news and things to do in Singapore! · 51,694 subscribers · [details](https://telekoala.com/@eatbooksg)
-- [SethLui.com](https://t.me/sethlui) - Uniting foodies all over Singapore! Here’s your one stop channel for all things delicious and yummy. · 14,049 subscribers · [details](https://telekoala.com/@sethlui)
-- [All About Food & Cooking](https://t.me/culinaryd) - Channel about tasty and sometimes healthy food. Cooking with pleasure. 💰Buy ads / Contact: ➡️ In Crypto: @innafoxD ➡️ In $, €: https://telega.io/c/culinaryD ... · 12,796 subscribers · [details](https://telekoala.com/@culinaryd)
-- [DanielFoodDiary](https://t.me/danielfooddiary) - The telegram channel for DanielFoodDiary.com JOIN for the NEWest restaurant & cafe openings in Singapore (and travel recommendations) · 12,184 subscribers · [details](https://telekoala.com/@danielfooddiary)
-- [Best Recipes  Cooking](https://t.me/best_recipes_cooking) - Cook, taste and fall in love ❤️ 👉 Link for friends: https://t.me/+K3MC-CXsa5UwYWJi · 11,473 subscribers · [details](https://telekoala.com/@best_recipes_cooking)
-- [Starbucks Singapore Official](https://t.me/starbuckssgofficial) - Everyday brews and news ☕️📰 · 11,224 subscribers · [details](https://telekoala.com/@starbuckssgofficial)
-- [HungryGoWhere 🍕](https://t.me/hungrygowheresg) - 11,021 subscribers · [details](https://telekoala.com/@hungrygowheresg)
-- [The Hungry Lifter](https://t.me/food_en) - A journal for people who lift and love to eat well. High-protein recipes, smarter grocery shopping, evidence-led training, and habits that hold up in real li... · 9,342 subscribers · [details](https://telekoala.com/@food_en)
-- [Miss Tam Chiak](https://t.me/misstamchiak) - Official Telegram channel for Miss Tam Chiak - Introducing Good Food in Singapore! · 9,095 subscribers · [details](https://telekoala.com/@misstamchiak)
-- [Dishes.Cooking.Food](https://t.me/dishes) - The largest community of cooks on Telegram! 🍳 Useful and delicious recipes for every day! 🥘 Buy ads: https://telega.io/c/dishes or @manalgner Owner - @thewor... · 8,419 subscribers · [details](https://telekoala.com/@dishes)
-- [Cold Storage Singapore](https://t.me/coldstoragesg) - At Cold Storage, you can be assured of freshness and quality foods. From air-flown fresh produce to niche grocery labels, we bring you a wide range of produc... · 2,306 subscribers · [details](https://telekoala.com/@coldstoragesg)
+- [SG Food Deals](https://t.me/sgfooddeals) - A Telegram channel for foodies with the latest food promotions and discounts in Singapore. 👉 Enquiry: tco.sg/sgfooddealsform 👉 Follow us: tco.sg/telegramcoll... · 134,254 subscribers · [details](https://telekoala.com/@sgfooddeals)
+- [Fork & Flame](https://t.me/culinary_haven) - Satisfy your cravings with global recipes, chef tips, and culinary stories 👩🏻‍🍳 · 111,949 subscribers · [details](https://telekoala.com/@culinary_haven)
+- [Tasty Bites Daily](https://t.me/kitchencrave) - Easy, delicious recipes for everyday cooking! 🌶️ · 68,068 subscribers · [details](https://telekoala.com/@kitchencrave)
+- [Eatbook](https://t.me/eatbooksg) - Reviews and recommendations on Singapore food 😋 Follow @TSLMedia to catch up on the latest news and things to do in Singapore! · 51,690 subscribers · [details](https://telekoala.com/@eatbooksg)
+- [SethLui.com](https://t.me/sethlui) - Uniting foodies all over Singapore! Here’s your one stop channel for all things delicious and yummy. · 14,054 subscribers · [details](https://telekoala.com/@sethlui)
+- [All About Food & Cooking](https://t.me/culinaryd) - Channel about tasty and sometimes healthy food. Cooking with pleasure. 💰Buy ads / Contact: ➡️ In Crypto: @innafoxD ➡️ In $, €: https://telega.io/c/culinaryD ... · 12,800 subscribers · [details](https://telekoala.com/@culinaryd)
+- [DanielFoodDiary](https://t.me/danielfooddiary) - The telegram channel for DanielFoodDiary.com JOIN for the NEWest restaurant & cafe openings in Singapore (and travel recommendations) · 12,177 subscribers · [details](https://telekoala.com/@danielfooddiary)
+- [Best Recipes  Cooking](https://t.me/best_recipes_cooking) - Cook, taste and fall in love ❤️ 👉 Link for friends: https://t.me/+K3MC-CXsa5UwYWJi · 11,488 subscribers · [details](https://telekoala.com/@best_recipes_cooking)
+- [Starbucks Singapore Official](https://t.me/starbuckssgofficial) - Everyday brews and news ☕️📰 · 11,222 subscribers · [details](https://telekoala.com/@starbuckssgofficial)
+- [HungryGoWhere 🍕](https://t.me/hungrygowheresg) - 11,020 subscribers · [details](https://telekoala.com/@hungrygowheresg)
+- [The Hungry Lifter](https://t.me/food_en) - A journal for people who lift and love to eat well. High-protein recipes, smarter grocery shopping, evidence-led training, and habits that hold up in real li... · 9,313 subscribers · [details](https://telekoala.com/@food_en)
+- [Miss Tam Chiak](https://t.me/misstamchiak) - Official Telegram channel for Miss Tam Chiak - Introducing Good Food in Singapore! · 9,094 subscribers · [details](https://telekoala.com/@misstamchiak)
+- [Dishes.Cooking.Food](https://t.me/dishes) - The largest community of cooks on Telegram! 🍳 Useful and delicious recipes for every day! 🥘 Buy ads: https://telega.io/c/dishes or @manalgner Owner - @thewor... · 8,422 subscribers · [details](https://telekoala.com/@dishes)
+- [Cold Storage Singapore](https://t.me/coldstoragesg) - At Cold Storage, you can be assured of freshness and quality foods. From air-flown fresh produce to niche grocery labels, we bring you a wide range of produc... · 2,311 subscribers · [details](https://telekoala.com/@coldstoragesg)
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed January 2, 2027. [Add yours](https://t.me/telekoalabot) for free.

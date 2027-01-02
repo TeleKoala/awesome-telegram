@@ -14,4 +14,4 @@ The biggest English Telegram bots, mini apps, channels and groups about film & t
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed January 2, 2027. [Add yours](https://t.me/telekoalabot) for free.

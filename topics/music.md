@@ -6,10 +6,10 @@ The biggest English Telegram bots, mini apps, channels and groups about music. M
 
 ## Bots
 
-- [VK Music Bot](https://t.me/vkmusic_bot) - Find and get any music · 2,089,583 monthly users · [details](https://telekoala.com/@vkmusic_bot)
-- [Deezer Music  Songs to profile](https://t.me/deezermusicbot) - 🤖Bot with music from Deezer, Spotify, SoundCloud, VK 📰Bots availability/updates - @DeezerMusicNews by @Torturets · 438,739 monthly users · [details](https://telekoala.com/@deezermusicbot)
-- [Classical Music](https://t.me/music) - This bot can help you find beautiful classical music. · 89,387 monthly users · [details](https://telekoala.com/@music)
-- [𝄞 ShazamVoiceBot  VoiceShazamBot Kuynavobot](https://t.me/shazamvoice_bot) - 🎶 Find any song by voice, audio or video. Ads & Support: @CyberEmperor · 33,950 monthly users · [details](https://telekoala.com/@shazamvoice_bot)
+- [VK Music Bot](https://t.me/vkmusic_bot) - Find and get any music · 2,063,053 monthly users · [details](https://telekoala.com/@vkmusic_bot)
+- [Deezer Music  Songs to profile](https://t.me/deezermusicbot) - 🤖Bot with music from Deezer, Spotify, SoundCloud, VK 📰Bots availability/updates - @DeezerMusicNews by @Torturets · 438,513 monthly users · [details](https://telekoala.com/@deezermusicbot)
+- [Classical Music](https://t.me/music) - This bot can help you find beautiful classical music. · 89,341 monthly users · [details](https://telekoala.com/@music)
+- [𝄞 ShazamVoiceBot  VoiceShazamBot Kuynavobot](https://t.me/shazamvoice_bot) - 🎶 Find any song by voice, audio or video. Ads & Support: @CyberEmperor · 32,856 monthly users · [details](https://telekoala.com/@shazamvoice_bot)
 - [AudD](https://t.me/auddbot) - Identifies music in voice messages, audio files, and videos Music Recognition API — audd.io · [details](https://telekoala.com/@auddbot)
 - [LastFM Robot](https://t.me/lastfmrobot) - Supports lastfm, librefm and listenbrainz. Recommended scrobbler: kawaiidango.github.io/pano-scrobbler · [details](https://telekoala.com/@lastfmrobot)
 - [Now Playing](https://t.me/nowplaybot) - Use me to share recently played Spotify, Yandex.Music or Last.fm songs. News: @nowplaylogs Userpic by @alberryart · [details](https://telekoala.com/@nowplaybot)
@@ -29,31 +29,31 @@ The biggest English Telegram bots, mini apps, channels and groups about music. M
 
 ## Channels
 
-- [Deezer Music Bot News](https://t.me/deezermusicnews) - Official news channel! Contact - @Torturets · 569,769 subscribers · [details](https://telekoala.com/@deezermusicnews)
-- [KAROL G 🤍 Fan Hub](https://t.me/karol) - 🤍 Everything KAROL G — Faster than anywhere else 📸 Instagram & TikTok updates in real-time 🎵 New music, tours & Spotify milestones 🔔 Never miss a Bichota mom... · 40,151 subscribers · [details](https://telekoala.com/@karol)
-- [System of a Down  SOAD](https://t.me/system_of_a_down_soad) - Discover System Of A Down's full discography. · 22,475 subscribers · [details](https://telekoala.com/@system_of_a_down_soad)
-- [Meladze Valerian](https://t.me/meladze_official) - Singer / Actor · 15,365 subscribers · [details](https://telekoala.com/@meladze_official)
-- [Dua Lipa Lately+](https://t.me/dualipabr) - Subscribe to receive daily updates about the singer-songwriter and covergirl Dua Lipa. For over 7 years, we have been your main source of news and multimedia... · 12,919 subscribers · [details](https://telekoala.com/@dualipabr)
-- [Boris Brejcha](https://t.me/brejcha) - Fun public · 11,802 subscribers · [details](https://telekoala.com/@brejcha)
+- [Deezer Music Bot News](https://t.me/deezermusicnews) - Official news channel! Contact - @Torturets · 568,746 subscribers · [details](https://telekoala.com/@deezermusicnews)
+- [KAROL G 🤍 Fan Hub](https://t.me/karol) - 🤍 Everything KAROL G — Faster than anywhere else 📸 Instagram & TikTok updates in real-time 🎵 New music, tours & Spotify milestones 🔔 Never miss a Bichota mom... · 40,059 subscribers · [details](https://telekoala.com/@karol)
+- [System of a Down  SOAD](https://t.me/system_of_a_down_soad) - Discover System Of A Down's full discography. · 22,478 subscribers · [details](https://telekoala.com/@system_of_a_down_soad)
+- [Meladze Valerian](https://t.me/meladze_official) - Singer / Actor · 15,361 subscribers · [details](https://telekoala.com/@meladze_official)
+- [Dua Lipa Lately+](https://t.me/dualipabr) - Subscribe to receive daily updates about the singer-songwriter and covergirl Dua Lipa. For over 7 years, we have been your main source of news and multimedia... · 12,897 subscribers · [details](https://telekoala.com/@dualipabr)
+- [Boris Brejcha](https://t.me/brejcha) - Fun public · 11,797 subscribers · [details](https://telekoala.com/@brejcha)
 - [Berlin gigs](https://t.me/berlingigs) - Berlin gigs under €20 🚭 = smokefree venue ♿️ = wheelchair accessible venue Information without guarantee. In doubt please contact the venue / promoter! · 10,576 subscribers · [details](https://telekoala.com/@berlingigs)
-- [BRAZILIAN FUNK](https://t.me/brazilian_phonk) - 🇧🇷Brazilian Funk🇧🇷 — hottest funk daily Turn on 🔔 and don’t miss a moment Share with friends & support📍 Made by👇🏼 @MANTOMANTOMANTO DM for ads or questions✍️ · 10,057 subscribers · [details](https://telekoala.com/@brazilian_phonk)
-- [SingSaver](https://t.me/singsaver) - 8,160 subscribers · [details](https://telekoala.com/@singsaver)
-- [Little Big](https://t.me/littlebigtg) - Little Big represents scalding cocktail of absurdity and pure craziness combined with powerful rave music. This cocktail is ruling Russian and European dance... · 7,594 subscribers · [details](https://telekoala.com/@littlebigtg)
-- [TRACE URBAN 🎧💥](https://t.me/trace_urbans) - We love URBAN Music 🎧❤️ · 5,535 subscribers · [details](https://telekoala.com/@trace_urbans)
-- [Refuge Worldwide](https://t.me/refugeworldwide) - Stay tuned for party info, workshop news and event updates 🔒 · 4,840 subscribers · [details](https://telekoala.com/@refugeworldwide)
-- [KATER // Events & News](https://t.me/kater_berlin) - Kater info channel // sharing all events, bookings and specials with you here. Check out our upcoming event listings on RA: https://de.ra.co/clubs/99161 · 4,282 subscribers · [details](https://telekoala.com/@kater_berlin)
-- [LORD OF THE LOST (Official)](https://t.me/lordtele) - The official Teelgram Channel of LORD OF THE LOST. Welcome! We only have this ONE rule: Please do not save/screenshot and post any videos/pictures or voice/v... · 3,374 subscribers · [details](https://telekoala.com/@lordtele)
-- [CTM Festival](https://t.me/ctmfestival) - Festival for Adventurous Music and Art www.ctm-festival.de · 3,296 subscribers · [details](https://telekoala.com/@ctmfestival)
-- [Rammstein](https://t.me/rammstein) - 🌐 www.rammstein.de 💭 Chat: @rammsteinzone 👥 instagram.com/RammsteinRepublik 👥 vk.com/RammsteinRepublik 🎧 spoti.fi/rammstein 📽 ramm.st/RammsteinOfficialYoutube · 2,611 subscribers · [details](https://telekoala.com/@rammstein)
+- [BRAZILIAN FUNK](https://t.me/brazilian_phonk) - 🇧🇷Brazilian Funk🇧🇷 — hottest funk daily Turn on 🔔 and don’t miss a moment Share with friends & support📍 Made by👇🏼 @MANTOMANTOMANTO DM for ads or questions✍️ · 10,009 subscribers · [details](https://telekoala.com/@brazilian_phonk)
+- [SingSaver](https://t.me/singsaver) - 8,155 subscribers · [details](https://telekoala.com/@singsaver)
+- [Little Big](https://t.me/littlebigtg) - Little Big represents scalding cocktail of absurdity and pure craziness combined with powerful rave music. This cocktail is ruling Russian and European dance... · 7,589 subscribers · [details](https://telekoala.com/@littlebigtg)
+- [TRACE URBAN 🎧💥](https://t.me/trace_urbans) - We love URBAN Music 🎧❤️ · 5,536 subscribers · [details](https://telekoala.com/@trace_urbans)
+- [Refuge Worldwide](https://t.me/refugeworldwide) - Stay tuned for party info, workshop news and event updates 🔒 · 4,839 subscribers · [details](https://telekoala.com/@refugeworldwide)
+- [KATER // Events & News](https://t.me/kater_berlin) - Kater info channel // sharing all events, bookings and specials with you here. Check out our upcoming event listings on RA: https://de.ra.co/clubs/99161 · 4,318 subscribers · [details](https://telekoala.com/@kater_berlin)
+- [LORD OF THE LOST (Official)](https://t.me/lordtele) - The official Teelgram Channel of LORD OF THE LOST. Welcome! We only have this ONE rule: Please do not save/screenshot and post any videos/pictures or voice/v... · 3,370 subscribers · [details](https://telekoala.com/@lordtele)
+- [CTM Festival](https://t.me/ctmfestival) - Festival for Adventurous Music and Art www.ctm-festival.de · 3,313 subscribers · [details](https://telekoala.com/@ctmfestival)
+- [Rammstein](https://t.me/rammstein) - 🌐 www.rammstein.de 💭 Chat: @rammsteinzone 👥 instagram.com/RammsteinRepublik 👥 vk.com/RammsteinRepublik 🎧 spoti.fi/rammstein 📽 ramm.st/RammsteinOfficialYoutube · 2,609 subscribers · [details](https://telekoala.com/@rammstein)
 - [°~ the mars volta ~°](https://t.me/francesthemute) - ~ A Place for Fans of ~ ☆ "The Mars Volta" ☆ ------------------------ ◇To concregate "Volta-Heads", to honor,..remember and enjoy this fabulous Band through ... · 277 subscribers · [details](https://telekoala.com/@francesthemute)
 - [MusicBoxLyrics](https://t.me/musicboxlyrics) - 225 subscribers · [details](https://telekoala.com/@musicboxlyrics)
 - [Drum Pads 24](https://t.me/drumpads24) - www.drumpads24.com/download Beatmakers community where we share sound packs, samples and music. Get Drum Pads 24 app and start to make beats and music. · 175 subscribers · [details](https://telekoala.com/@drumpads24)
 
 ## Groups
 
-- [웃ElectroNoize&Art웃](https://t.me/electronoize) - Are you into electronic music? Then you've come to the right place 🎧Just share your stuff and let us enjoy and live music and art from old to new school. All... · 156 members · [details](https://telekoala.com/@electronoize)
+- [웃ElectroNoize&Art웃](https://t.me/electronoize) - Are you into electronic music? Then you've come to the right place 🎧Just share your stuff and let us enjoy and live music and art from old to new school. All... · 157 members · [details](https://telekoala.com/@electronoize)
 - [Geekos Daw - openSUSE Linux OS Pro Audio](https://t.me/geekosdaw) - This is the support group for the Geekos Daw project. Please stay in the context of the project, we do not cover generic topics. wiki: https://www.geekoswiki... · 112 members · [details](https://telekoala.com/@geekosdaw)
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed January 2, 2027. [Add yours](https://t.me/telekoalabot) for free.

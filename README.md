@@ -4,7 +4,7 @@
 
 Curated lists of the best Telegram bots, mini apps, channels and groups, sorted by topic and by language. Every entry was looked at by a human, dead ones fall out, and the numbers are refreshed from the tree at [telekoala.com](https://telekoala.com).
 
-Last refresh: December 31, 2026 · 1113 English entries in the tree, the biggest of each topic are here.
+Last refresh: January 2, 2027 · 1126 English entries in the tree, the biggest of each topic are here.
 
 ## By topic
 
@@ -53,10 +53,10 @@ Last refresh: December 31, 2026 · 1113 English entries in the tree, the biggest
 The topic lists above are in English. The biggest in other languages:
 
 - [Russian (Русский)](languages/ru.md) · 964 entries
-- [Portuguese (Português)](languages/pt.md) · 805 entries
-- [Spanish (Español)](languages/es.md) · 695 entries
-- [German (Deutsch)](languages/de.md) · 404 entries
-- [French (Français)](languages/fr.md) · 266 entries
+- [Portuguese (Português)](languages/pt.md) · 807 entries
+- [Spanish (Español)](languages/es.md) · 697 entries
+- [German (Deutsch)](languages/de.md) · 407 entries
+- [French (Français)](languages/fr.md) · 267 entries
 - [Chinese (中文)](languages/zh.md) · 31 entries
 - [Persian (فارسی)](languages/fa.md) · 24 entries
 
@@ -82,7 +82,7 @@ Small bots run by the koala: one job each, no setup, free. [What each one does](
 
 ## A website for your channel, group or bot
 
-[treehouse.im](https://treehouse.im) turns it into a small website that people can find without Telegram. Free, set up in the bot, no code. [See an example](https://telekoala.treehouse.im).
+[treehouse.im](https://treehouse.im) turns it into a small website that people can find without Telegram. Free whatever your size, no code: send your link to [@TreehouseIMBot](https://t.me/TreehouseIMBot). [See an example](https://telekoala.treehouse.im) · [Channel](https://t.me/treehouseim)
 
 ## Add an entry
 
@@ -96,5 +96,5 @@ Please do not open pull requests for single entries: the lists are written from 
 
 ---
 
-🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed December 31, 2026. [Add yours](https://t.me/telekoalabot) for free.
+🐨 From [Telekoala](https://telekoala.com), the koala's tree of Telegram finds. Refreshed January 2, 2027. [Add yours](https://t.me/telekoalabot) for free.
 
